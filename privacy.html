@@ -9,7 +9,7 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective December 19, 2026</p>
+<p class="meta">Effective December 23, 2026</p>
 
 <p>This policy covers the Hobwork app and the apps that run on it: Rhizome, Wickula, Seedlink, Sower, Shelver, Spools, Taproot, Labels, Notify and Home Assistant (together, "the apps").</p>
 
@@ -23,12 +23,14 @@
 
 <h2>Where your information is kept</h2>
 <p>Each app saves what you enter, such as your candles, filament spools, book lists, downloads, labels and settings, on your own Hobwork server. Some settings, like your theme and text size, are saved on your phone. You control both, and you can delete them at any time.</p>
-<p>Keys and passwords you add for other services are stored encrypted on your server and in your phone's keychain. They are used only to connect to the service you added them for.</p>
+<p>Keys and passwords you add for other services are kept on your own server, and some apps also keep them in your phone's keychain. They are used only to connect to the service you added them for.</p>
+<p>Seedlink encrypts your OpenSubtitles login, and your seedbox password while it waits for the copy worker on your server. The copy worker keeps the seedbox password in a private file that isn't encrypted. Some other keys, such as a TVDB key, are stored without encryption.</p>
 
 <h2>Services the apps contact for you</h2>
-<p>Some features look things up on outside services. The app sends only what is needed for the lookup, like a title, ISBN or barcode number, and never your name, email or account. These services have their own privacy policies:</p>
+<p>Some features look things up on outside services. The app sends only what is needed for the lookup, like a title, ISBN or barcode number, and never your name or email. The exception is a service you sign in to, such as OpenSubtitles, which receives the username and password you saved for it. These services have their own privacy policies:</p>
 <ul>
-<li><strong>Movie and TV details and posters</strong> (Sower, Seedlink): TMDB, TVDB, TVmaze, OMDb and Watchmode. This product uses the TMDB API but is not endorsed or certified by TMDB.</li>
+<li><strong>Movie and TV details and posters</strong> (Sower, Seedlink): TMDB, TVDB, TVmaze, OMDb and Watchmode. Your phone may load posters straight from TMDB, which then sees your internet address. This product uses the TMDB API but is not endorsed or certified by TMDB.</li>
+<li><strong>Subtitles</strong> (Seedlink): OpenSubtitles receives the title's catalog number and the language, and your login if you saved one.</li>
 <li><strong>Book details and covers</strong> (Shelver): Audible, Audnexus, Open Library, Google Books, Apple's iTunes Search and Comic Vine.</li>
 <li><strong>Product details</strong> (Wickula): barcode databases receive the barcode you scan.</li>
 <li><strong>Notifications:</strong> Apple's push service delivers notifications to your phone. If you set up Pushover in Notify, Pushover receives the message text.</li>
@@ -43,9 +45,9 @@
 
 <h2>Your choices</h2>
 <ul>
-<li><strong>Export:</strong> each app's Settings has "Export my data", which downloads everything it holds about you as a file.</li>
-<li><strong>Delete:</strong> each app's Settings has "Delete my data". Removing the app and your server deletes everything.</li>
-<li><strong>Disconnect:</strong> you can remove any key or connected service in Settings at any time.</li>
+<li><strong>Export:</strong> each app's Settings has "Export my data", which downloads what it holds about you as a file. Passwords, keys and tokens are left out.</li>
+<li><strong>Delete:</strong> each app's Settings has "Delete my data". Seedlink saves a backup on your server first and keeps it for 90 days. Removing the app and your server deletes everything.</li>
+<li><strong>Disconnect:</strong> you can remove a saved login or service in the app's Settings. Keys kept in Hobwork itself are removed in Hobwork. The copy worker keeps its own copy of the seedbox password until you remove it there.</li>
 </ul>
 
 <h2>Children</h2>
