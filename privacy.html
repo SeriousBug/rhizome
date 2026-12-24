@@ -9,7 +9,7 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective December 23, 2026</p>
+<p class="meta">Effective December 24, 2026</p>
 
 <p>This policy covers the Hobwork app and the apps that run on it: Rhizome, Wickula, Seedlink, Sower, Shelver, Spools, Taproot, Labels, Notify and Home Assistant (together, "the apps").</p>
 
@@ -24,7 +24,7 @@
 <h2>Where your information is kept</h2>
 <p>Each app saves what you enter, such as your candles, filament spools, book lists, downloads, labels and settings, on your own Hobwork server. Some settings, like your theme and text size, are saved on your phone. You control both, and you can delete them at any time.</p>
 <p>Keys and passwords you add for other services are kept on your own server, and some apps also keep them in your phone's keychain. They are used only to connect to the service you added them for.</p>
-<p>Seedlink encrypts your OpenSubtitles login, and your seedbox password while it waits for the copy worker on your server. The copy worker keeps the seedbox password in a private file that isn't encrypted. Some other keys, such as a TVDB key, are stored without encryption.</p>
+<p>Seedlink encrypts your OpenSubtitles login, and your seedbox password while it waits for the copy worker on your server. The copy worker keeps the seedbox password in a private file that isn't encrypted. Your TVDB key and Taproot address in Seedlink are encrypted too. Some keys in other apps are stored without encryption.</p>
 
 <h2>Services the apps contact for you</h2>
 <p>Some features look things up on outside services. The app sends only what is needed for the lookup, like a title, ISBN or barcode number, and never your name or email. The exception is a service you sign in to, such as OpenSubtitles, which receives the username and password you saved for it. These services have their own privacy policies:</p>
@@ -33,7 +33,7 @@
 <li><strong>Subtitles</strong> (Seedlink): OpenSubtitles receives the title's catalog number and the language, and your login if you saved one.</li>
 <li><strong>Book details and covers</strong> (Shelver): Audible, Audnexus, Open Library, Google Books, Apple's iTunes Search and Comic Vine.</li>
 <li><strong>Product details</strong> (Wickula): barcode databases receive the barcode you scan.</li>
-<li><strong>Notifications:</strong> Apple's push service delivers notifications to your phone. If you set up Pushover in Notify, Pushover receives the message text.</li>
+<li><strong>Notifications:</strong> Apple's push service delivers notifications to your phone.</li>
 <li><strong>Your own servers:</strong> apps you connect to your seedbox, Plex, Home Assistant or printer talk to those servers directly.</li>
 </ul>
 
@@ -41,13 +41,13 @@
 <p>The apps ask for the camera (to scan barcodes and labels), photos (to import pictures and screenshots), notifications, and the local network (to reach your own servers). Each permission is used only for the feature that asks for it, and the apps keep working if you say no.</p>
 
 <h2>How long information is kept</h2>
-<p>History such as finished transfers, jobs and notifications is deleted automatically after 30 to 90 days. Labels are removed 90 days after printing. Other things you create, like candles and spools, stay until you delete them.</p>
+<p>History such as finished transfers, jobs and notifications is deleted automatically after 30 to 90 days. Seedlink then keeps only a download's ID and a date, so the same download isn't copied again by itself. It removes these about 30 days after the download leaves the seedbox. Labels are removed 90 days after printing. Other things you create, like candles and spools, stay until you delete them.</p>
 
 <h2>Your choices</h2>
 <ul>
-<li><strong>Export:</strong> each app's Settings has "Export my data", which downloads what it holds about you as a file. Passwords, keys and tokens are left out.</li>
-<li><strong>Delete:</strong> each app's Settings has "Delete my data". Seedlink saves a backup on your server first and keeps it for 90 days. Removing the app and your server deletes everything.</li>
-<li><strong>Disconnect:</strong> you can remove a saved login or service in the app's Settings. Keys kept in Hobwork itself are removed in Hobwork. The copy worker keeps its own copy of the seedbox password until you remove it there.</li>
+<li><strong>Export:</strong> most apps have "Export my data" in Settings, which downloads what the app holds about you as a file. Rhizome and Sower don't have it yet; the person who runs your server can give you that data. Passwords, keys and tokens are left out.</li>
+<li><strong>Delete:</strong> most apps have "Delete my data" in Settings (in Sower it's "Delete all my data"). Rhizome doesn't have it yet; the person who runs your server can delete that data. Seedlink saves a backup on your server first and keeps it for 90 days. Removing the app and your server deletes everything.</li>
+<li><strong>Disconnect:</strong> you can remove a saved login or service in the app's Settings. Keys kept in Hobwork itself are removed in Hobwork. When you disconnect the seedbox in Seedlink, the copy worker deletes its copy of the login too.</li>
 </ul>
 
 <h2>Children</h2>
